@@ -7,3 +7,5 @@ test_format = 1.0
     # -------------------------------
 
     test_upgrade_from.1927439.name = "0.63.7~ynh1"
+
+    test_upgrade_from.86a7be9.name = "0.107.0~ynh1"
