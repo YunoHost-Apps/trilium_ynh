@@ -17,8 +17,12 @@ ynh_systemctl --service=$app --action="stop" --log_path="systemd"
 
 ynh_script_progression "Upgrading source files..."
 
+# Stale better-sqlite3 build files from <=0.107 crash 0.108 on startup (TriliumNext/Trilium#12886).
+ynh_script_progression "Removing stale better-sqlite3 native binding from previous versions..."
+rm -rf "$install_dir/node_modules/better-sqlite3/build"
+
 # Download, check integrity, uncompress and patch the source from app.src
-ynh_setup_source --dest_dir="$install_dir" --keep="config.ini" --full_replace=1
+ynh_setup_source --dest_dir="$install_dir" --keep="config.ini"
 
 #=================================================
 # REAPPLY SYSTEM CONFIGURATIONS
