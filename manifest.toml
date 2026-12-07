@@ -17,7 +17,7 @@ cpe = "cpe:2.3:a:trilium_project:trilium"
 fund = "https://github.com/sponsors/zadam"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = [ "amd64", "arm64" ]
 multi_instance = true
@@ -75,3 +75,4 @@ ram.runtime = "110M"
 
     [resources.ports]
     main.default = 8095
+    
