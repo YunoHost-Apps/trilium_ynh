@@ -8,7 +8,7 @@ It shall NOT be edited by hand.
   Trilium Notes, packaged for YunoHost
 </h1>
 
-Hierarchical note taking application with focus on building large personal knowledge base
+Application to build your personal knowledge base
 
 [![Version: 0.108.0~ynh2](https://img.shields.io/badge/Version-0.108.0~ynh2-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/trilium/)
 

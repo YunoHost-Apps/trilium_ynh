@@ -2,8 +2,8 @@ packaging_format = 2
 
 id = "trilium"
 name = "Trilium Notes"
-description.en = "Hierarchical note taking application with focus on building large personal knowledge base"
-description.fr = "Application de prise de note hiérarchique centrée sur la construction d'une large base de connaissances personnelle"
+description.en = "Application to build your personal knowledge base"
+description.fr = "Application permettant de créer votre base de connaissances personnelle"
 
 version = "0.108.0~ynh2"
 
@@ -17,7 +17,7 @@ cpe = "cpe:2.3:a:trilium_project:trilium"
 fund = "https://github.com/sponsors/zadam"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = [ "amd64", "arm64" ]
 multi_instance = true
