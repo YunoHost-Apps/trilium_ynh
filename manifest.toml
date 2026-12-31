@@ -5,7 +5,7 @@ name = "Trilium Notes"
 description.en = "Application to build your personal knowledge base"
 description.fr = "Application permettant de créer votre base de connaissances personnelle"
 
-version = "0.109.0~ynh1"
+version = "0.109.1~ynh1"
 
 maintainers = ["Jules Bertholet"]
 
@@ -56,10 +56,10 @@ ram.runtime = "110M"
     [resources.sources]
 
         [resources.sources.main]
-        amd64.url = "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-Server-v0.109.0-linux-x64.tar.xz"
-        amd64.sha256 = "7829acbe258f7f70ce50abf6d2e237539e727ca1646255ebd0dc6a7d3efa7cce"
-        arm64.url = "https://github.com/TriliumNext/Trilium/releases/download/v0.109.0/TriliumNotes-Server-v0.109.0-linux-arm64.tar.xz"
-        arm64.sha256 = "d630b9ef11966ac34db8a71afb2715af8af2832068837454e7191dd8df0e613f"
+        amd64.url = "https://github.com/TriliumNext/Trilium/releases/download/v0.109.1/TriliumNotes-Server-v0.109.1-linux-x64.tar.xz"
+        amd64.sha256 = "a705f1dc8aff24ba7e63f10c49cff7c3d68df45fff3f2f2e45a028c1eacff1d1"
+        arm64.url = "https://github.com/TriliumNext/Trilium/releases/download/v0.109.1/TriliumNotes-Server-v0.109.1-linux-arm64.tar.xz"
+        arm64.sha256 = "eae2cafa16a20e0c15a92a3605be74ce25232a01064ad6bed4024b3af0d02337"
         autoupdate.strategy = "latest_github_release"
         autoupdate.asset.amd64 = "^TriliumNotes-Server-v\\d+(\\.\\d+){2}-linux-x64\\.tar\\.xz"
         autoupdate.asset.arm64 = "^TriliumNotes-Server-v\\d+(\\.\\d+){2}-linux-arm64\\.tar\\.xz"
